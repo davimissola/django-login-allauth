@@ -10,5 +10,7 @@ Projeto de estudos em Django focado em autenticação de usuários, combinando l
 * **Python**
 * **Django**
 * **django-allauth**
-* **python-dotenv** (gerenciamento de variáveis de ambiente)
+* **HTML5**
+* **CSS3**
+* **JavaScript**
 
